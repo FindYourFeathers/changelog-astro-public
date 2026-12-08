@@ -1,5 +1,5 @@
 <!-- readme-standard: 2026-11-02 -->
-<img src="assets/banner.svg" alt="Heather's AstroLog, FindYourFeathers: kept ready, a record of what is done to this home, in plain words. A sun held by an open circle, with four waves drawing in beneath it, in sage on a dark ground." width="100%">
+<img src="assets/banner.svg" alt="Heather's AstroLog, FindYourFeathers: kept ready, a record of what is done to this home, in plain words. A sun held by an open circle, with four waves drawing in beneath it, in plum on a dark ground." width="100%">
 
 # <img src="assets/icons/scroll-text.svg" width="32" height="32" alt=""> `FindYourFeathers` · the AstroLog
 
@@ -8,9 +8,9 @@
 This room is part of a home on GitHub kept for Heather. Christopher W ([@drasticstatic](https://github.com/drasticstatic)),
 a friend, set it up as a gift and keeps it. Nothing here speaks for Heather yet, and Heather decides what stays.
 
-![Kind](https://img.shields.io/badge/Kind-built_pages-4f8a63?style=flat-square)
-![Status](https://img.shields.io/badge/Status-kept_ready-1f3b2c?style=flat-square)
-![Changed](https://img.shields.io/badge/Changed-2026--12--03-3f6e51?style=flat-square)
+![Kind](https://img.shields.io/badge/Kind-built_pages-8c6aa0?style=flat-square)
+![Status](https://img.shields.io/badge/Status-kept_ready-4b3657?style=flat-square)
+![Changed](https://img.shields.io/badge/Changed-2026--12--03-6d517d?style=flat-square)
 ![For](https://img.shields.io/badge/For-Heather-64748b?style=flat-square)
 
 <img src="assets/icons/map-pin.svg" width="16" height="16" alt=""> **You are here:** FindYourFeathers › `changelog-astro-public` · public · twin of `changelog-astro` (private): only built pages would arrive here, and none has

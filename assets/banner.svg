@@ -16,21 +16,21 @@
     .halo { opacity: 0 }
   </style>
   <defs>
-    <linearGradient id="ground" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#122021"/><stop offset="1" stop-color="#0d151d"/></linearGradient>
-    <linearGradient id="line" gradientUnits="userSpaceOnUse" x1="668" y1="0" x2="1160" y2="0"><stop offset="0.00" stop-color="#3f6e51"/><stop offset="0.50" stop-color="#4f8a63"/><stop offset="1.00" stop-color="#a2c3ad"/></linearGradient>
-    <linearGradient id="fade" gradientUnits="userSpaceOnUse" x1="620" y1="0" x2="1200" y2="0"><stop offset="0" stop-color="#4f8a63" stop-opacity="0"/><stop offset=".35" stop-color="#4f8a63"/><stop offset="1" stop-color="#a2c3ad"/></linearGradient>
+    <linearGradient id="ground" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#231e31"/><stop offset="1" stop-color="#131423"/></linearGradient>
+    <linearGradient id="line" gradientUnits="userSpaceOnUse" x1="668" y1="0" x2="1160" y2="0"><stop offset="0.00" stop-color="#705480"/><stop offset="0.50" stop-color="#8c6aa0"/><stop offset="1.00" stop-color="#c5b2d0"/></linearGradient>
+    <linearGradient id="fade" gradientUnits="userSpaceOnUse" x1="620" y1="0" x2="1200" y2="0"><stop offset="0" stop-color="#8c6aa0" stop-opacity="0"/><stop offset=".35" stop-color="#8c6aa0"/><stop offset="1" stop-color="#c5b2d0"/></linearGradient>
     <clipPath id="card"><rect width="1200" height="260" rx="18"/></clipPath>
   </defs>
   <g clip-path="url(#card)">
     <!-- an opaque ground: the same picture on GitHub's light and dark themes -->
     <rect width="1200" height="260" fill="url(#ground)"/>
     <circle class="breathe" cx="980.3" cy="94.9" r="46" fill="url(#line)"/>
-    <path class="draw" pathLength="100" d="M1023.0 44.6A66 66 0 1 1 958.1 32.7" fill="none" stroke="#4f8a63" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:0.20s"/>
+    <path class="draw" pathLength="100" d="M1023.0 44.6A66 66 0 1 1 958.1 32.7" fill="none" stroke="#8c6aa0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:0.20s"/>
     <path class="draw" pathLength="100" d="M620 164.0Q691.9 182.9 763.7 164.0Q835.6 145.1 907.5 164.0Q979.3 182.9 1051.2 164.0Q1123.1 145.1 1194.9 164.0Q1266.8 182.9 1338.7 164.0" fill="none" stroke="url(#fade)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:0.40s"/>
     <path class="draw" pathLength="100" d="M620 183.3Q685.1 164.5 750.1 183.3Q815.2 202.2 880.3 183.3Q945.4 164.5 1010.4 183.3Q1075.5 202.2 1140.6 183.3Q1205.6 164.5 1270.7 183.3" fill="none" stroke="url(#fade)" stroke-width="2.8000000000000003" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:0.90s"/>
     <path class="draw" pathLength="100" d="M620 202.7Q693.4 224.9 766.8 202.7Q840.2 180.5 913.6 202.7Q986.9 224.9 1060.3 202.7Q1133.7 180.5 1207.1 202.7Q1280.5 224.9 1353.9 202.7" fill="none" stroke="url(#fade)" stroke-width="2.4000000000000004" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:1.40s"/>
     <path class="draw" pathLength="100" d="M620 222.0Q692.5 238.3 765.1 222.0Q837.6 205.7 910.2 222.0Q982.7 238.3 1055.2 222.0Q1127.8 205.7 1200.3 222.0Q1272.8 238.3 1345.4 222.0" fill="none" stroke="url(#fade)" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:1.90s"/>
-    <rect x="0.0" y="248" width="300.5" height="12" fill="#1f3b2c"/><rect x="300.0" y="248" width="300.5" height="12" fill="#3f6e51"/><rect x="600.0" y="248" width="300.5" height="12" fill="#4f8a63"/><rect x="900.0" y="248" width="300.5" height="12" fill="#e6f2ea"/>
-    <g font-family="Helvetica Neue, Helvetica, Arial, sans-serif"><text x="56" y="56.6" fill="#5a916c" font-size="15" font-weight="700" letter-spacing=".6">FindYourFeathers</text><text x="56" y="122.2" fill="#e6f2ea" font-size="60" font-weight="700" letter-spacing="-.5">Heather's AstroLog</text><text x="56" y="166.0" fill="#c8d5ce" font-size="23">Kept ready: a record of what is done to this home, in</text><text x="56" y="196.8" fill="#c8d5ce" font-size="23">plain words.</text></g>
+    <rect x="0.0" y="248" width="300.5" height="12" fill="#4b3657"/><rect x="300.0" y="248" width="300.5" height="12" fill="#6d517d"/><rect x="600.0" y="248" width="300.5" height="12" fill="#8c6aa0"/><rect x="900.0" y="248" width="300.5" height="12" fill="#f4edf7"/>
+    <g font-family="Helvetica Neue, Helvetica, Arial, sans-serif"><text x="56" y="56.6" fill="#9c7fad" font-size="15" font-weight="700" letter-spacing=".6">FindYourFeathers</text><text x="56" y="122.2" fill="#f4edf7" font-size="60" font-weight="700" letter-spacing="-.5">Heather's AstroLog</text><text x="56" y="166.0" fill="#d7d0db" font-size="23">Kept ready: a record of what is done to this home, in</text><text x="56" y="196.8" fill="#d7d0db" font-size="23">plain words.</text></g>
   </g>
 </svg>
