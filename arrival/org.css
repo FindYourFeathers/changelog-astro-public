@@ -1,0 +1,167 @@
+/* The look of Heather's AstroLog for the arrival kit: the home's plum, quietly. Plum on paper by
+   morning, pale plum on a dark ground by evening. The six tone values are the home's
+   (findyourfeathers.github.io, src/data/site.ts `tone`): primary #8c6aa0, deep #4b3657, mid #6d517d,
+   tint #f4edf7, on-dark #cfb0e0, on-dark-soft #e7d5f0. Load after arrival.css, before the site's own CSS.
+
+   Modes are set on attribute selectors, so a card in the welcome guide can preview a scheme by carrying
+   data-theme itself. --primary, --mid and --focus are this home's own tokens. Measured (WCAG, on the
+   scheme's own ground): text 16:1 or more in both schemes, notes 7.7:1 or more, links 6.5:1 (Morning)
+   and 10.0:1 (Evening). */
+
+:root,
+[data-theme="morning"] {
+  --background: #fbfafc; /* paper with a breath of plum */
+  --foreground: #211826;
+  --heading: #4b3657; /* 10.3:1 */
+  --muted: #454147; /* 9.6:1 */
+  --surface: #fdfcfe;
+  --surface-muted: #f6f1f9;
+  --border: #d1c8d6;
+  --accent: #6d517d; /* 6.5:1 on paper */
+  --accent-strong: #4b3657;
+  --on-accent: #ffffff; /* 6.7:1 on the accent */
+  --primary: #8c6aa0;
+  --mid: #6d517d;
+  --focus: #4b3657;
+  --scrim: rgba(251, 250, 252, 0.8);
+  --arr-backdrop: rgba(33, 24, 38, 0.38);
+  color-scheme: light;
+}
+
+[data-theme="evening"] {
+  --background: #120d14; /* a dark ground with a breath of plum, mixed from the deep shade */
+  --foreground: #f4eef8; /* 16.9:1 */
+  --heading: #f4eef8;
+  --muted: #a8a2ac; /* 7.7:1 */
+  --surface: #1e1622;
+  --surface-muted: #2e2234;
+  --border: #3d3144;
+  --accent: #cfb0e0; /* 10.0:1 */
+  --accent-strong: #e7d5f0;
+  --on-accent: #120d14;
+  --primary: #8c6aa0;
+  --mid: #6d517d;
+  --focus: #e7d5f0;
+  --scrim: rgba(18, 13, 20, 0.72);
+  --arr-backdrop: rgba(9, 6, 10, 0.72);
+  color-scheme: dark;
+}
+
+/* Shared by both schemes. No face is carried: headings ask for the serif Heather's own site wears,
+   then common book faces, and the body uses the reader's own system face. Nothing is downloaded. */
+:root,
+[data-theme] {
+  --font-heading: "Cormorant Garamond", "EB Garamond", Garamond, "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  --font-body: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  --heading-settings: normal;
+  --body-leading: 1.65;
+  --perf: var(--border);
+  /* The strip on a scheme's card in the welcome guide: the ground of that scheme, with one line of plum. */
+  --ink: linear-gradient(90deg, var(--accent) 0 28%, transparent 28%) 0 100% / 100% 3px no-repeat, var(--surface-muted);
+}
+h1,
+h2,
+h3 {
+  font-weight: 600;
+  letter-spacing: 0;
+}
+code,
+kbd,
+pre {
+  font-variant-numeric: tabular-nums;
+}
+
+/* ── shape: soft corners, no shadows, no blur behind anything. ─────────────────────────────── */
+:root {
+  --arr-radius: 6px;
+  --arr-lift: none;
+}
+.arr-card-ink {
+  background-size: auto;
+}
+/* A window opens over a plain scrim. The page behind it is not blurred. */
+.arr-dialog::backdrop {
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+/* ── a hairline where the kit draws a rule ────────────────────────────────────────────────── */
+.arr-rule {
+  height: 1px;
+  background: var(--border);
+}
+.arr-people:not(.arr-people-compact),
+.arr-latest {
+  border: 1px solid var(--border);
+  border-radius: var(--arr-radius);
+  background: var(--surface);
+  overflow: hidden;
+}
+.arr-people:not(.arr-people-compact) > li + li,
+.arr-latest > li + li {
+  border-top: 1px solid var(--border);
+}
+.arr-latest a:hover {
+  background: var(--surface-muted);
+}
+
+/* ── the current page in the menu: a line of plum under its name ──────────────────────────── */
+:root:not([data-contrast="more"]) .arr-nav-a[aria-current="page"],
+:root:not([data-contrast="more"]) .arr-nav-a.is-current {
+  box-shadow: inset 0 -2px 0 var(--accent);
+}
+/* "You are here" on the map. */
+.arr-map-card.is-here {
+  box-shadow: inset 0 0 0 2px var(--accent);
+}
+
+/* ── focus, on everything the kit draws ───────────────────────────────────────────────────── */
+:is(.arr-chip, .arr-swatch, .arr-x, .arr-btn, .arr-link, .arr-nav-a, .arr-nav-row, .arr-foot-a, .arr-menu-news, .arr-map-card, .arr-input, .arr-strip-btn):focus-visible,
+.arr-opt:has(:focus-visible),
+.arr-switch > :focus-visible + .arr-switch-track {
+  outline-color: var(--focus);
+}
+
+/* Christopher W's tile, wherever the kit draws a person (the People section, the credit under each entry, the guide,
+   the ledger): his own GitHub profile picture, a copy kept with these pages (assets/people/christopher.jpg, 160 px,
+   the same copy his other records keep: fetched once from his GitHub profile on 12 December 2026 and made small).
+   It is here on his own word of 12 December 2026, and it is his own. Nothing is asked of another site. It is round,
+   like every tile here; the sprout the kit would draw for him is hidden under it. */
+arrival-avatar[name="Christopher W"],
+arrival-avatar[name="Christopher W"]:not(:defined) {
+  border-radius: 50%;
+  background: url("../assets/people/christopher.jpg") center / cover no-repeat;
+}
+arrival-avatar[name="Christopher W"] .arr-avatar-img {
+  opacity: 0;
+}
+
+/* The cookie in the corner (public/cookie/, my-template patterns/the-cookie 1.1): drawn from this home's own colours,
+   so it follows both schemes, and its card in the kit's own surface and type. */
+:root {
+  --cookie-dough: var(--surface-muted);
+  --cookie-edge: var(--accent);
+  --cookie-chip: var(--accent-strong);
+  --cookie-line: 1.5;
+  --cookie-plate: color-mix(in srgb, var(--background) 78%, transparent);
+  --cookie-bg: var(--surface);
+  --cookie-ink: var(--foreground);
+  --cookie-muted: var(--muted);
+  --cookie-rule: var(--border);
+  --cookie-accent: var(--accent);
+  --cookie-on-accent: var(--on-accent);
+  --cookie-focus: var(--accent-strong);
+  --cookie-font: var(--font-body);
+  --cookie-radius: 12px;
+  --cookie-backdrop: rgba(0, 0, 0, 0.55);
+}
+.cookie-title {
+  font-family: var(--font-heading);
+  color: var(--heading);
+}
+/* The dock keeps clear of the cookie: its row starts to the right of the cookie's corner, and stays centred. */
+:root .universal-footer {
+  padding-left: 4.25rem;
+  padding-right: 4.25rem;
+}
